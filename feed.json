@@ -6,7 +6,7 @@
       "cheapestTWD": 14210,
       "deeplink": "https://www.skyscanner.com.tw/transport/flights/tpe/mel/270217/270223/?adults=1",
       "hasDeal": false,
-      "seenAt": "2026-12-30T08:00:00",
+      "seenAt": "2026-12-30T12:00:00",
       "vsHistory": ""
     },
     "CN": {
@@ -14,9 +14,9 @@
       "bestAirport": "SHA",
       "cheapestTWD": 6589,
       "deeplink": "https://www.skyscanner.com.tw/transport/flights/tpe/sha/270113/270115/?adults=1",
-      "hasDeal": true,
-      "seenAt": "2026-12-30T08:00:00",
-      "vsHistory": "比歷史低 12%"
+      "hasDeal": false,
+      "seenAt": "2026-12-30T12:00:00",
+      "vsHistory": ""
     },
     "DE": {
       "bestAirline": "南方",
@@ -24,7 +24,7 @@
       "cheapestTWD": 23133,
       "deeplink": "https://www.skyscanner.com.tw/transport/flights/tpe/fra/270201/270215/?adults=1",
       "hasDeal": false,
-      "seenAt": "2026-12-30T08:00:00",
+      "seenAt": "2026-12-30T12:00:00",
       "vsHistory": ""
     },
     "FR": {
@@ -33,7 +33,7 @@
       "cheapestTWD": 24951,
       "deeplink": "https://www.skyscanner.com.tw/transport/flights/tpe/cdg/270504/270603/?adults=1",
       "hasDeal": false,
-      "seenAt": "2026-12-30T08:00:00",
+      "seenAt": "2026-12-30T12:00:00",
       "vsHistory": ""
     },
     "GB": {
@@ -51,7 +51,7 @@
       "cheapestTWD": 4371,
       "deeplink": "https://www.skyscanner.com.tw/transport/flights/tpe/hkg/270218/270221/?adults=1",
       "hasDeal": false,
-      "seenAt": "2026-12-30T08:00:00",
+      "seenAt": "2026-12-30T12:00:00",
       "vsHistory": ""
     },
     "IN": {
@@ -69,7 +69,7 @@
       "cheapestTWD": 4669,
       "deeplink": "https://www.skyscanner.com.tw/transport/flights/tpe/oka/270215/270219/?adults=1",
       "hasDeal": false,
-      "seenAt": "2026-12-30T08:00:00",
+      "seenAt": "2026-12-30T12:00:00",
       "vsHistory": ""
     },
     "KR": {
@@ -78,7 +78,7 @@
       "cheapestTWD": 4404,
       "deeplink": "https://www.skyscanner.com.tw/transport/flights/tpe/cju/270111/270115/?adults=1",
       "hasDeal": false,
-      "seenAt": "2026-12-30T08:00:00",
+      "seenAt": "2026-12-30T12:00:00",
       "vsHistory": ""
     },
     "MO": {
@@ -87,8 +87,8 @@
       "cheapestTWD": 6192,
       "deeplink": "https://www.skyscanner.com.tw/transport/flights/tpe/mfm/270301/270304/?adults=1",
       "hasDeal": true,
-      "seenAt": "2026-12-30T08:00:00",
-      "vsHistory": "比歷史低 16%"
+      "seenAt": "2026-12-30T12:00:00",
+      "vsHistory": "比歷史低 12%"
     },
     "MY": {
       "bestAirline": "酷航",
@@ -96,7 +96,7 @@
       "cheapestTWD": 7682,
       "deeplink": "https://www.skyscanner.com.tw/transport/flights/tpe/kul/270220/270318/?adults=1",
       "hasDeal": false,
-      "seenAt": "2026-12-30T08:00:00",
+      "seenAt": "2026-12-30T12:00:00",
       "vsHistory": ""
     },
     "NL": {
@@ -114,7 +114,7 @@
       "cheapestTWD": 4139,
       "deeplink": "https://www.skyscanner.com.tw/transport/flights/tpe/mnl/270220/270221/?adults=1",
       "hasDeal": false,
-      "seenAt": "2026-12-30T08:00:00",
+      "seenAt": "2026-12-30T12:00:00",
       "vsHistory": ""
     },
     "TH": {
@@ -123,7 +123,7 @@
       "cheapestTWD": 6622,
       "deeplink": "https://www.skyscanner.com.tw/transport/flights/tpe/bkk/270228/270304/?adults=1",
       "hasDeal": false,
-      "seenAt": "2026-12-30T08:00:00",
+      "seenAt": "2026-12-30T12:00:00",
       "vsHistory": ""
     },
     "US": {
@@ -132,7 +132,7 @@
       "cheapestTWD": 24984,
       "deeplink": "https://www.skyscanner.com.tw/transport/flights/tpe/sea/270126/270208/?adults=1",
       "hasDeal": false,
-      "seenAt": "2026-12-30T08:00:00",
+      "seenAt": "2026-12-30T12:00:00",
       "vsHistory": ""
     },
     "VN": {
@@ -141,11 +141,11 @@
       "cheapestTWD": 5596,
       "deeplink": "https://www.skyscanner.com.tw/transport/flights/tpe/han/270105/270109/?adults=1",
       "hasDeal": true,
-      "seenAt": "2026-12-30T08:00:00",
-      "vsHistory": "比歷史低 12%"
+      "seenAt": "2026-12-30T12:00:00",
+      "vsHistory": "比歷史低 10%"
     }
   },
-  "generatedAt": "2026-12-30T08:00:00",
+  "generatedAt": "2026-12-30T12:00:00",
   "newLows": [],
   "sections": [
     {
@@ -164,7 +164,7 @@
           "origin": "",
           "price": 4139,
           "ret": "02/21",
-          "seenAt": "2026-12-30T08:00:00",
+          "seenAt": "2026-12-30T12:00:00",
           "url": "https://www.skyscanner.com.tw/transport/flights/tpe/mnl/270220/270221/?adults=1",
           "verified": false,
           "vsHistory": ""
@@ -181,7 +181,7 @@
           "origin": "",
           "price": 4371,
           "ret": "02/21",
-          "seenAt": "2026-12-30T08:00:00",
+          "seenAt": "2026-12-30T12:00:00",
           "url": "https://www.skyscanner.com.tw/transport/flights/tpe/hkg/270218/270221/?adults=1",
           "verified": false,
           "vsHistory": ""
@@ -198,7 +198,7 @@
           "origin": "",
           "price": 4404,
           "ret": "01/15",
-          "seenAt": "2026-12-30T08:00:00",
+          "seenAt": "2026-12-30T12:00:00",
           "url": "https://www.skyscanner.com.tw/transport/flights/tpe/cju/270111/270115/?adults=1",
           "verified": false,
           "vsHistory": ""
@@ -215,7 +215,7 @@
           "origin": "",
           "price": 4669,
           "ret": "02/19",
-          "seenAt": "2026-12-30T08:00:00",
+          "seenAt": "2026-12-30T12:00:00",
           "url": "https://www.skyscanner.com.tw/transport/flights/tpe/oka/270215/270219/?adults=1",
           "verified": false,
           "vsHistory": ""
@@ -232,7 +232,7 @@
           "origin": "",
           "price": 5596,
           "ret": "01/09",
-          "seenAt": "2026-12-30T08:00:00",
+          "seenAt": "2026-12-30T12:00:00",
           "url": "https://www.skyscanner.com.tw/transport/flights/tpe/han/270105/270109/?adults=1",
           "verified": false,
           "vsHistory": ""
@@ -256,7 +256,7 @@
           "origin": "",
           "price": 11328,
           "ret": "04/07",
-          "seenAt": "2026-12-30T08:00:00",
+          "seenAt": "2026-12-30T12:00:00",
           "url": "https://www.skyscanner.com.tw/transport/flights/tpe/cju/270403/270407/?adults=1",
           "verified": true,
           "vsHistory": "即時真實價 · TP估比近期低 30%"
@@ -273,7 +273,7 @@
           "origin": "",
           "price": 11092,
           "ret": "02/19",
-          "seenAt": "2026-12-30T08:00:00",
+          "seenAt": "2026-12-30T12:00:00",
           "url": "https://www.skyscanner.com.tw/transport/flights/tpe/ngo/270215/270219/?adults=1",
           "verified": true,
           "vsHistory": "即時真實價 · TP估比近期低 26%"
@@ -290,7 +290,7 @@
           "origin": "",
           "price": 10846,
           "ret": "04/03",
-          "seenAt": "2026-12-30T08:00:00",
+          "seenAt": "2026-12-30T12:00:00",
           "url": "https://www.skyscanner.com.tw/transport/flights/tpe/cts/270327/270403/?adults=1",
           "verified": true,
           "vsHistory": "即時真實價 · TP估比近期低 21%"
@@ -307,7 +307,7 @@
           "origin": "",
           "price": 6722,
           "ret": "02/23",
-          "seenAt": "2026-12-30T08:00:00",
+          "seenAt": "2026-12-30T12:00:00",
           "url": "https://www.skyscanner.com.tw/transport/flights/tpe/ceb/270220/270223/?adults=1",
           "verified": false,
           "vsHistory": "比歷史低 21%"
@@ -315,19 +315,19 @@
         {
           "airline": "酷航",
           "airlineCode": "TR",
-          "city": "胡志明",
-          "code": "SGN",
-          "country": "VN",
-          "dep": "02/18",
+          "city": "東京成田",
+          "code": "NRT",
+          "country": "JP",
+          "dep": "02/21",
           "isFavorite": false,
           "note": "",
           "origin": "",
-          "price": 8079,
-          "ret": "02/21",
-          "seenAt": "2026-12-30T08:00:00",
-          "url": "https://www.skyscanner.com.tw/transport/flights/tpe/sgn/270218/270221/?adults=1",
+          "price": 7715,
+          "ret": "02/25",
+          "seenAt": "2026-12-30T12:00:00",
+          "url": "https://www.skyscanner.com.tw/transport/flights/tpe/nrt/270221/270225/?adults=1",
           "verified": false,
-          "vsHistory": "比歷史低 18%"
+          "vsHistory": "比歷史低 19%"
         }
       ],
       "title": "性價比(比歷史低)"
@@ -348,7 +348,7 @@
           "origin": "",
           "price": 14210,
           "ret": "02/23",
-          "seenAt": "2026-12-30T08:00:00",
+          "seenAt": "2026-12-30T12:00:00",
           "url": "https://www.skyscanner.com.tw/transport/flights/tpe/mel/270217/270223/?adults=1",
           "verified": false,
           "vsHistory": ""
@@ -365,7 +365,7 @@
           "origin": "",
           "price": 16160,
           "ret": "03/02",
-          "seenAt": "2026-12-30T08:00:00",
+          "seenAt": "2026-12-30T12:00:00",
           "url": "https://www.skyscanner.com.tw/transport/flights/tpe/syd/270225/270302/?adults=1",
           "verified": false,
           "vsHistory": ""
@@ -382,7 +382,7 @@
           "origin": "",
           "price": 23133,
           "ret": "02/15",
-          "seenAt": "2026-12-30T08:00:00",
+          "seenAt": "2026-12-30T12:00:00",
           "url": "https://www.skyscanner.com.tw/transport/flights/tpe/fra/270201/270215/?adults=1",
           "verified": false,
           "vsHistory": ""
@@ -399,7 +399,7 @@
           "origin": "",
           "price": 24951,
           "ret": "06/03",
-          "seenAt": "2026-12-30T08:00:00",
+          "seenAt": "2026-12-30T12:00:00",
           "url": "https://www.skyscanner.com.tw/transport/flights/tpe/cdg/270504/270603/?adults=1",
           "verified": false,
           "vsHistory": ""
@@ -416,7 +416,7 @@
           "origin": "",
           "price": 24984,
           "ret": "02/08",
-          "seenAt": "2026-12-30T08:00:00",
+          "seenAt": "2026-12-30T12:00:00",
           "url": "https://www.skyscanner.com.tw/transport/flights/tpe/sea/270126/270208/?adults=1",
           "verified": false,
           "vsHistory": ""
@@ -440,7 +440,7 @@
           "origin": "",
           "price": 9691,
           "ret": "03/05",
-          "seenAt": "2026-12-30T08:00:00",
+          "seenAt": "2026-12-30T12:00:00",
           "url": "https://www.skyscanner.com.tw/transport/flights/tpe/pvg/270228/270305/?adults=1",
           "verified": true,
           "vsHistory": "歷史低點"
@@ -457,7 +457,7 @@
           "origin": "",
           "price": 13650,
           "ret": "03/05",
-          "seenAt": "2026-12-30T08:00:00",
+          "seenAt": "2026-12-30T12:00:00",
           "url": "https://www.skyscanner.com.tw/transport/flights/tpe/pek/270228/270305/?adults=1",
           "verified": true,
           "vsHistory": ""
@@ -474,7 +474,7 @@
           "origin": "",
           "price": 56431,
           "ret": "03/05",
-          "seenAt": "2026-12-30T08:00:00",
+          "seenAt": "2026-12-30T12:00:00",
           "url": "https://www.skyscanner.com.tw/transport/flights/tpe/ctu/270228/270305/?adults=1",
           "verified": true,
           "vsHistory": ""
@@ -491,7 +491,7 @@
           "origin": "",
           "price": 14415,
           "ret": "03/04",
-          "seenAt": "2026-12-30T08:00:00",
+          "seenAt": "2026-12-30T12:00:00",
           "url": "https://www.skyscanner.com.tw/transport/flights/tpe/xmn/270228/270304/?adults=1",
           "verified": true,
           "vsHistory": ""
@@ -508,7 +508,7 @@
           "origin": "",
           "price": 11024,
           "ret": "03/04",
-          "seenAt": "2026-12-30T08:00:00",
+          "seenAt": "2026-12-30T12:00:00",
           "url": "https://www.skyscanner.com.tw/transport/flights/tpe/hgh/270228/270304/?adults=1",
           "verified": true,
           "vsHistory": "接近低點"
